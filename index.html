@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dash Board</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sedan:ital@0;1&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/45aaaa9f76.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <main>
+    <section class="left">
+      <div class="profile">
+        <img src="https://st5.depositphotos.com/84198524/73664/v/1600/depositphotos_736646134-stock-illustration-cartoon-profile-picture-portrait-man.jpg/" alt="Profile Picture" />
+        <p>Kamesh</p>
+      </div>
+      <div class="nav">
+        <i class="fa-solid fa-list"></i>
+        <a href="#board">Dashboard</a>
+      </div>
+      <div class="nav">
+        <i class="fa-solid fa-folder-open"></i>
+        <a href="#Data">Data</a>
+      </div>
+      <div class="nav">
+        <i class="fa-solid fa-user"></i>
+        <a href="#User">User</a>
+      </div>
+      <div class="nav">
+        <i class="fa-solid fa-calendar-days"></i>
+        <a href="#Schedule">Schedule</a>
+      </div>
+      <div class="nav">
+        <i class="fa-solid fa-address-card"></i>
+        <a href="#Contact">Contact</a>
+      </div>
+    </section>
+
+    <section class="right">
+      <header>
+        <h1>DashBoard</h1>
+        <input placeholder="Search..." />
+      </header>
+
+      <article id="board">
+        <div>
+          <h3>Activities</h3>
+          <p>June - November 2025</p>
+        </div>
+        <div>
+          <img src="BarGraph.png" alt="graphic" />
+        </div>
+      </article>
+
+      <article id="Data">
+        <div>
+          <h3>DASHBOARD DATA</h3>
+        </div>
+        <div class="card-con">
+          <div class="card1 card">
+            <i class="fa-solid fa-tags"></i>
+            <p class="cardhead">Total Revenue</p>
+            <p class="carddata">$456,45,22</p>
+          </div>
+          <div class="card2 card">
+            <i class="fa-solid fa-atom"></i>
+            <p class="cardhead">Total Likes</p>
+            <p class="carddata">$4,45,22</p>
+          </div>
+          <div class="card3 card">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p class="cardhead">Total Follwer</p>
+            <p class="carddata">$423,56,45,22</p>
+          </div>
+          <div class="card4 card">
+            <i class="fa-solid fa-section"></i>
+            <p class="cardhead">Total Earning</p>
+            <p class="carddata">$456,45,22</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="User">
+        <h3>User interactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Number of Users</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>January</td><td>1000</td></tr>
+            <tr><td>February</td><td>1200</td></tr>
+            <tr><td>March</td><td>1500</td></tr>
+            <tr><td>April</td><td>1250</td></tr>
+            <tr><td>May</td><td>1600</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article id="Schedule">
+        <div class="schedule-head">
+          <h3>Today's Schedule</h3>
+          <p>See all</p>
+        </div>
+        <div class="schedule-details">
+          <div>
+            <p class="meets head">Meeting with suppliers from Kutta Bali</p>
+            <p class="meets detail">14:00 - 15:00</p>
+            <p class="meets detail">At Sunset Road, Kutta Bali</p>
+          </div>
+        </div>
+        <div class="schedule-details">
+          <div>
+            <p class="meets head">Meeting with suppliers from vijay kumar</p>
+            <p class="meets detail">24:00 - 02:00</p>
+            <p class="meets detail">At Sunset Road, Kutta Bali</p>
+          </div>
+        </div>
+        <div class="schedule-details">
+          <div>
+            <p class="meets head">Meeting with suppliers from king Bali</p>
+            <p class="meets detail">14:00 - 15:00</p>
+            <p class="meets detail">At Sunset Road, Kutta Bali</p>
+          </div>
+        </div>
+        <div class="schedule-details">
+          <div>
+            <p class="meets head">Meeting with suppliers from james</p>
+            <p class="meets detail">14:00 - 15:00</p>
+            <p class="meets detail">At Sunset Road, Kutta Bali</p>
+          </div>
+        </div>
+        <div class="schedule-details">
+          <div>
+            <p class="meets head">Meeting with suppliers from virat </p>
+            <p class="meets detail">14:00 - 15:00</p>
+            <p class="meets detail">At setra Road, lord temple</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="Contact">
+        <h3>Contact Details</h3>
+        <div class="contact-inner">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d124382.63500030329!2d80.19312639999998!3d13.038387199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1752348253616!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen=""
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="feedback-form">
+            <h2>Feedback</h2>
+            <form action="#" method="post">
+              <input type="text" name="name" placeholder="Your name" required /><br />
+              <input type="email" name="email" placeholder="Your email" required /><br />
+              <textarea name="message" placeholder="Your feedback" required></textarea><br />
+              <input type="submit" value="Submit Feedback" />
+            </form>
+          </div>
+        </div>
+      </article>
+
+      <footer>
+        <div>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div>&copy; 2024 Your Company Name. All Rights Reserved.</div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
